@@ -119,8 +119,8 @@ def md_to_tex(md_text: str) -> str:
 
     close_lists(0)
 
-    preamble = r"""\documentclass[10.5pt,a4paper]{article}
-\usepackage[a4paper,top=1.7cm,bottom=1.7cm,left=2.0cm,right=2.0cm]{geometry}
+    preamble = r"""\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,top=1.5cm,bottom=1.5cm,left=1.9cm,right=1.9cm]{geometry}
 \usepackage{xeCJK}
 \usepackage{xcolor}
 \usepackage{enumitem}
@@ -148,18 +148,18 @@ def md_to_tex(md_text: str) -> str:
   pdftitle={上海海洋大学算法竞赛备赛参考}
 }
 
-\linespread{1.32}
-\setlength{\parskip}{4pt}
+\linespread{1.28}
+\setlength{\parskip}{3.5pt}
 \setlength{\parindent}{0pt}
 
 \titleformat{\section}
   {\large\bfseries\color{primary}}
   {}{0pt}{}
   [{\color{rulegray}\titlerule[0.6pt]}]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 
-\setlist[itemize,1]{leftmargin=1.4em,itemsep=2.2pt,parsep=0pt,topsep=3pt,label={\color{primary}\textbullet}}
-\setlist[itemize,2]{leftmargin=1.4em,itemsep=1.8pt,parsep=0pt,topsep=2pt,label={\color{primary}\textendash}}
+\setlist[itemize,1]{leftmargin=1.4em,itemsep=1.8pt,parsep=0pt,topsep=2.5pt,label={\color{primary}\textbullet}}
+\setlist[itemize,2]{leftmargin=1.4em,itemsep=1.4pt,parsep=0pt,topsep=1.5pt,label={\color{primary}\textendash}}
 
 \pagestyle{fancy}
 \fancyhf{}
